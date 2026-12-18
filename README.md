@@ -32,6 +32,8 @@
 
 ## Install
 
+- 로컬 환경 설정 없이 구성만 먼저 시험해 보려면 [브라우저에서 이력서 payload 점검 및 HTML·PDF 생성 흐름 실행하기](https://socialistic.ai/ko/skill/resume-nextjs-9b6444?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)를 바로 열어 볼 수 있습니다 (호스팅 편집기가 아닌 실행 진입점이며, 포크 후 커스터마이즈는 아래 로컬 절차를 따릅니다).
+
 ```bash
 # fork to your github account & git cloning your forked repository
 npm install
